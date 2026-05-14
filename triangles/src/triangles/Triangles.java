@@ -90,4 +90,9 @@ public class Triangles {
 	public double round(double num, byte dec) {
 		return Math.round(num * Math.pow(10, dec)) / Math.pow(10, dec);
 	}
+	public double perimetre(double radi) {
+		double perimetro = 0;
+		perimetro = 2 * Math.PI * radi;
+		return perimetro;
+	}
 }
